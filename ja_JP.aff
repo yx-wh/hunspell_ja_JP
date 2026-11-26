@@ -973,3 +973,85 @@ SFX	YN	い	く/f1TeTo	い
 SFX	YN	い	かっ/Ta	い
 SFX	YN	い	けれ/Ba	い
 SFX	YN	い	かろ/Yo	い
+
+# 文語形容詞（ク活用・シク活用共用、head は連用形）
+# [^し]く -> し はク活用、しく -> 0 はシク活用。
+# 現代辞書形（熱い・楽しい）は独立語彙なので く->い / く->しい は作らない。
+SFX WA Y 8
+SFX WA く し [^し]く
+SFX WA く 0 しく
+SFX WA く き く
+SFX WA く けれ く
+SFX WA く から く
+SFX WA く かれ く
+SFX WA く かり く
+SFX WA く かる く
+
+# 文語上二段（head は連用形 -i）
+SFX WC Y 25
+SFX WC き くる き
+SFX WC ぎ ぐる ぎ
+SFX WC し する し
+SFX WC じ ずる じ
+SFX WC ち つる ち
+SFX WC ぢ づる ぢ
+SFX WC に ぬる に
+SFX WC び ぶる び
+SFX WC み むる み
+SFX WC り るる り
+SFX WC ひ ふる ひ
+SFX WC い ゆる い
+SFX WC き くれ き
+SFX WC ぎ ぐれ ぎ
+SFX WC し すれ し
+SFX WC じ ずれ じ
+SFX WC ち つれ ち
+SFX WC ぢ づれ ぢ
+SFX WC に ぬれ に
+SFX WC び ぶれ び
+SFX WC み むれ み
+SFX WC り るれ り
+SFX WC ひ ふれ ひ
+SFX WC い ゆれ い
+SFX WC 0 よ .
+
+# 文語下二段（head は連用形 -e、非え行）
+SFX WD Y 25
+SFX WD け くる け
+SFX WD げ ぐる げ
+SFX WD せ する せ
+SFX WD ぜ ずる ぜ
+SFX WD て つる て
+SFX WD で づる で
+SFX WD ね ぬる ね
+SFX WD べ ぶる べ
+SFX WD め むる め
+SFX WD れ るる れ
+SFX WD へ ふる へ
+SFX WD ゑ うる ゑ
+SFX WD け くれ け
+SFX WD げ ぐれ げ
+SFX WD せ すれ せ
+SFX WD ぜ ずれ ぜ
+SFX WD て つれ て
+SFX WD で づれ で
+SFX WD ね ぬれ ね
+SFX WD べ ぶれ べ
+SFX WD め むれ め
+SFX WD れ るれ れ
+SFX WD へ ふれ へ
+SFX WD ゑ うれ ゑ
+SFX WD 0 よ .
+
+# 文語ア行下二段（漢字語幹。「得」など。kana head「え」は FULLSTRIP が
+# 必要になるため使わず、kanji head に 0->る/れ/よ を当てる）
+SFX WE Y 3
+SFX WE 0 る .
+SFX WE 0 れ .
+SFX WE 0 よ .
+
+# 文語ヤ行下二段（head は連用形 -e。「越ゆ」など）
+SFX WF Y 3
+SFX WF え ゆる え
+SFX WF え ゆれ え
+SFX WF 0 よ .

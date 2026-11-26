@@ -1,2 +1,5 @@
 *.bak
 *.un~
+tools/hunspell_probe
+__pycache__/
+*.pyc
