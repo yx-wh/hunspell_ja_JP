@@ -988,7 +988,7 @@ SFX WA く かり く
 SFX WA く かる く
 
 # 文語上二段（head は連用形 -i）。ヤ行は い、ワ行は ゐ。
-SFX WC Y 28
+SFX WC Y 29
 SFX WC き くる き
 SFX WC ぎ ぐる ぎ
 SFX WC し する し
@@ -1012,6 +1012,7 @@ SFX WC び ぶれ び
 SFX WC み むれ み
 SFX WC り るれ り
 SFX WC ひ ふれ ひ
+SFX WC ひ ふ ひ
 SFX WC い ゆれ い
 SFX WC ゐ う ゐ
 SFX WC ゐ うる ゐ
@@ -1019,7 +1020,7 @@ SFX WC ゐ うれ ゐ
 SFX WC 0 よ .
 
 # 文語下二段（head は連用形 -e）。ヤ行は え、ワ行は ゑ。
-SFX WD Y 27
+SFX WD Y 28
 SFX WD け くる け
 SFX WD げ ぐる げ
 SFX WD せ する せ
@@ -1043,6 +1044,7 @@ SFX WD べ ぶれ べ
 SFX WD め むれ め
 SFX WD れ るれ れ
 SFX WD へ ふれ へ
+SFX WD へ ふ へ
 SFX WD ゑ うれ ゑ
 SFX WD え ゆる え
 SFX WD え ゆれ え
