@@ -832,16 +832,40 @@ SFX	3e	く	こい	く
 SFX	3e	来	来い	来
 
 #は行四段動詞
-SFX	4A	Y	2 
+SFX	4A	Y	10
 SFX	4A	ふ	は/f1f2Yo	ふ
 SFX	4A	う	は/f1f2Yo	う
-SFX	4I	Y	2	
+SFX	4A	く	か/f1f2Yo	く
+SFX	4A	ぐ	が/f1f2Yo	ぐ
+SFX	4A	す	さ/f1f2Yo	す
+SFX	4A	つ	た/f1f2Yo	つ
+SFX	4A	ぬ	な/f1f2Yo	ぬ
+SFX	4A	ぶ	ば/f1f2Yo	ぶ
+SFX	4A	む	ま/f1f2Yo	む
+SFX	4A	る	ら/f1f2Yo	る
+SFX	4I	Y	10
 SFX	4I	ふ	ひ/m0TiSuSgTeTaTc	ふ
 SFX	4I	う	ひ/m0TiSuSgTeTaTc	う
-SFX	4E	Y	2	
+SFX	4I	く	き/m0TiSuSgTeTaTc	く
+SFX	4I	ぐ	ぎ/m0TiSuSgTeTaTc	ぐ
+SFX	4I	す	し/m0TiSuSgTeTaTc	す
+SFX	4I	つ	ち/m0TiSuSgTeTaTc	つ
+SFX	4I	ぬ	に/m0TiSuSgTeTaTc	ぬ
+SFX	4I	ぶ	び/m0TiSuSgTeTaTc	ぶ
+SFX	4I	む	み/m0TiSuSgTeTaTc	む
+SFX	4I	る	り/m0TiSuSgTeTaTc	る
+SFX	4E	Y	10
 SFX	4E	ふ	へ/Ba	ふ
 SFX	4E	う	へ/Ba	う
-SFX	4U	Y	2	
+SFX	4E	く	け/Ba	く
+SFX	4E	ぐ	げ/Ba	ぐ
+SFX	4E	す	せ/Ba	す
+SFX	4E	つ	て/Ba	つ
+SFX	4E	ぬ	ね/Ba	ぬ
+SFX	4E	ぶ	べ/Ba	ぶ
+SFX	4E	む	め/Ba	む
+SFX	4E	る	れ/Ba	る
+SFX	4U	Y	2
 SFX	4U	ふ	う	ふ
 SFX	4U	う	ふ	う
 
