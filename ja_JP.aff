@@ -987,8 +987,8 @@ SFX WA く かれ く
 SFX WA く かり く
 SFX WA く かる く
 
-# 文語上二段（head は連用形 -i）
-SFX WC Y 25
+# 文語上二段（head は連用形 -i）。ヤ行は い、ワ行は ゐ。
+SFX WC Y 28
 SFX WC き くる き
 SFX WC ぎ ぐる ぎ
 SFX WC し する し
@@ -1013,10 +1013,13 @@ SFX WC み むれ み
 SFX WC り るれ り
 SFX WC ひ ふれ ひ
 SFX WC い ゆれ い
+SFX WC ゐ う ゐ
+SFX WC ゐ うる ゐ
+SFX WC ゐ うれ ゐ
 SFX WC 0 よ .
 
-# 文語下二段（head は連用形 -e、非え行）
-SFX WD Y 25
+# 文語下二段（head は連用形 -e）。ヤ行は え、ワ行は ゑ。
+SFX WD Y 27
 SFX WD け くる け
 SFX WD げ ぐる げ
 SFX WD せ する せ
@@ -1041,6 +1044,8 @@ SFX WD め むれ め
 SFX WD れ るれ れ
 SFX WD へ ふれ へ
 SFX WD ゑ うれ ゑ
+SFX WD え ゆる え
+SFX WD え ゆれ え
 SFX WD 0 よ .
 
 # 文語ア行下二段（漢字語幹。「得」など。kana head「え」は FULLSTRIP が
@@ -1050,8 +1055,6 @@ SFX WE 0 る .
 SFX WE 0 れ .
 SFX WE 0 よ .
 
-# 文語ヤ行下二段（head は連用形 -e。「越ゆ」など）
-SFX WF Y 3
-SFX WF え ゆる え
-SFX WF え ゆれ え
-SFX WF 0 よ .
+# 零 okurigana 語幹（漢字語幹。head 自体が全活用形の表面で、派生規則なし）
+# W0 は Zz と同じく「未定義のまま」にする。`SFX W0 Y 0` を書くと
+# hunspell が他の SFX を読み込まなくなるため、絶対に定義しない。
